@@ -1,0 +1,13 @@
+[project]
+name = "ZenithTask"
+version = "1.0.0"
+description = "A personal task management service."
+authors = [
+    { name = "Zachary" }
+]
+requires-python = ">=3.10"
+dependencies = [
+    "Django>=5.0",
+]
+
+

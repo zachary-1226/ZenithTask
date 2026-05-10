@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <title>Django CRUD Aplication</title>
+    
+</head>
+
+<body>
+    <nav>
+        <ul>
+            <li>
+                <a href="/">Home</a>
+            </li>
+            <li>
+                <a href="/tasks">Tasks</a>
+            </li>
+            
+            {% if user.is_authenticated %}
+            <li>
+                <a href="/logout">Logout</a>
+            </li>
+            {% else %}
+            <li>
+                <a href="/signup">Signup</a>
+            </li>
+            <li>
+                <a href="/signin">Signin</a>
+            </li>
+            {% endif %} 
+        </ul>
+    </nav>
+    {% block content %}
+
+    {% endblock %}
+   
+    
+    
+</body>
+
+</html>
